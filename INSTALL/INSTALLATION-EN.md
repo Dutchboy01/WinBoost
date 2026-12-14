@@ -1,7 +1,7 @@
 # Installing WinBoost (EN)
 
 ## Install
-1. Download `WinBoostSetup.exe` from the [Releases page](https://github.com/PixelStack1/WinBoost/releases). Requires Windows 10 (2004+) or Windows 11, 64-bit.
+1. Download `WinBoostSetup.exe` from the [Releases page](https://github.com/Dutchboy01/WinBoost/releases). Requires Windows 10 (2004+) or Windows 11, 64-bit.
 2. Run it. SmartScreen may say "Windows protected your PC": click **More info** → **Run anyway** (the app is not code-signed).
 3. Accept the administrator prompt (WinBoost changes system settings and needs it).
 4. Pick your language, keep the Desktop shortcut ticked if you want it, and finish. WinBoost goes to `C:\Program Files\WinBoost` and can start right away.
