@@ -50,9 +50,9 @@ Pas de contournement d'anti-triche, pas de pilote noyau, pas de désactivation d
 
 ## 🚀 Installation
 
-Télécharge **WinBoostSetup.exe** dans les [Releases](https://github.com/PixelStack1/WinBoost/releases), lance-le, c'est tout. Windows 10 (2004+) ou 11, 64 bits.
+Télécharge **WinBoostSetup.exe** dans les [Releases](https://github.com/Dutchboy01/WinBoost/releases), lance-le, c'est tout. Windows 10 (2004+) ou 11, 64 bits.
 
-*Grab **WinBoostSetup.exe** from [Releases](https://github.com/PixelStack1/WinBoost/releases) and run it. Windows 10 (2004+) or 11, 64-bit.*
+*Grab **WinBoostSetup.exe** from [Releases](https://github.com/Dutchboy01/WinBoost/releases) and run it. Windows 10 (2004+) or 11, 64-bit.*
 
 Guide détaillé : [`INSTALL/INSTALLATION-FR.md`](INSTALL/INSTALLATION-FR.md) · [English guide](INSTALL/INSTALLATION-EN.md)
 
