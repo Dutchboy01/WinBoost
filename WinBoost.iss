@@ -1,4 +1,4 @@
-; Inno Setup script - WinBoost by Corpse
+; Inno Setup script - WinBoost by Dutchboy01
 #define AppName "WinBoost"
 #define AppVersion "1.0.2"
 #define AppExe "WinBoost.exe"
@@ -19,8 +19,8 @@ VersionInfoVersion={#AppVersion}.0
 VersionInfoProductVersion={#AppVersion}
 VersionInfoProductTextVersion={#AppVersion}
 VersionInfoDescription={#AppName} Setup
-AppPublisher=Corpse
-AppCopyright=(c) Corpse
+AppPublisher=Dutchboy01
+AppCopyright=(c) Dutchboy01
 DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes

@@ -23,6 +23,6 @@ $exe = Join-Path $OutDir 'WinBoost.exe'
 # Desktop shortcut (optional convenience)
 $sh = New-Object -ComObject WScript.Shell
 $s = $sh.CreateShortcut((Join-Path ([Environment]::GetFolderPath('Desktop')) 'WinBoost.lnk'))
-$s.TargetPath = $exe; $s.WorkingDirectory = $OutDir; $s.IconLocation = "$exe,0"; $s.Description = 'WinBoost - by Corpse'; $s.Save()
+$s.TargetPath = $exe; $s.WorkingDirectory = $OutDir; $s.IconLocation = "$exe,0"; $s.Description = 'WinBoost - by Dutchboy01'; $s.Save()
 Write-Host "`nOK -> $exe" -ForegroundColor Green
 # Optional installer (Inno Setup 6):  & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /DPublishDir="$OutDir" .\WinBoost.iss

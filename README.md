@@ -2,7 +2,7 @@
 
 **Tire le maximum de ton PC pour le jeu sur Windows 11.** / **Squeeze every frame out of Windows 11 for gaming.**
 
-*by Corpse — v1.0.2*
+*by Dutchboy01 — v1.0.2*
 
 ![WinBoost](docs/screenshot.png)
 
@@ -71,4 +71,4 @@ Les réglages sont décrits dans `WinBoost/Data/settings.json`. Un `settings.jso
 
 ---
 
-*WinBoost — by Corpse. Utilise-le à tes risques. L'application crée un point de restauration avant chaque lot et n'applique rien si ce point ne peut pas être créé.*
+*WinBoost — by Dutchboy01. Utilise-le à tes risques. L'application crée un point de restauration avant chaque lot et n'applique rien si ce point ne peut pas être créé.*

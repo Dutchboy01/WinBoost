@@ -4,7 +4,7 @@ namespace WinBoost;
 public static class AppConstants
 {
     public const string AppName = "WinBoost";
-    public const string Author = "Corpse";
+    public const string Author = "Dutchboy01";
     public const string Version = "1.0.2";
     public const string LogFileName = "winboost.log";
     public const string TaskName = AppName + " Auto-Reapply";

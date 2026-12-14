@@ -25,7 +25,7 @@ public sealed partial class AboutPage : Page
             if (Logo.Source is null && File.Exists(png)) Logo.Source = new Microsoft.UI.Xaml.Media.Imaging.BitmapImage(new Uri(png));
         }
         catch (Exception ex) { AppLog.Warn("About logo: " + ex.Message); }
-        ByText.Text = Loc.T("ByCorpse");
+        ByText.Text = Loc.T("ByAuthor");
         VersionText.Text = Loc.F("About.Version", AppConstants.Version);
         TaglineText.Text = Loc.T("AppTagline");
         DescText.Text = Loc.T("About.Desc");
